@@ -27,6 +27,9 @@
 ## Interfaz de usuario
 Muestra una lista de usuarios, al seleccionar un usuario muestra su nombre, email y los workouts que tiene asignados. Si pulsamos sobre un workout, mostrará una lista de ejercicios y si seleccionamos un ejercicio mostrará los detalles como la descripción.
 
+> [!NOTE]
+> Para salir de la aplicación, pulsar al botón **Logout**
+
 ![Captura de pantalla 2025-04-01 152609](https://github.com/user-attachments/assets/f315d2b5-23ae-4489-80c9-bddf7c6075ef)
 
 > Interfaz de usuario.

@@ -15,67 +15,86 @@ Welcome to the DI04---Rensisfit wiki!
 
 
 ![Descargar Proyecto](https://github.com/user-attachments/assets/50f1ad1f-6acc-47cb-be31-a66233202151)
+> El video muestra como descargar el proyecto desde Github.
 
+# Manual de uso.
 
-## Manual de uso.
-
-### Iniciar Sesión: 
+## Iniciar Sesión: 
 
 1. Pulsar el botón Login.
 2. Introducir email y contraseña.
-3. Pulsar 'Login' para acceder a la aplicación o pulsar 'Cancelar'.
+3. Pulsar 'Login' para acceder a la aplicación o de lo contrario pulsar 'Cancelar'.
 
 ![2025_04_01_15_06_17_mkv_V3](https://github.com/user-attachments/assets/be6dddea-8d18-4837-90a8-ca6660464afa)
-> Se muestra una pantalla de inicio con el título RensisFit, un enlace Web y un botón para iniciar sesión.
+> Acceso mediante email y contraseña.
 
-### Interfaz de usuario:
+## Interfaz de usuario:
+Muestra una lista de usuarios
 
 ![Captura de pantalla 2025-04-01 152609](https://github.com/user-attachments/assets/f315d2b5-23ae-4489-80c9-bddf7c6075ef)
 
-> Se muestra una lista de usuarios, los entrenamientos asignados del usuario seleccionado y los ejercicios presentes en un entrenamiento.
+> Interfaz de usuario.
 
 ## Workouts.
 
-![Captura de pantalla 2025-04-01 183222](https://github.com/user-attachments/assets/a4fa40c1-8d83-450c-bc3d-6268def51875)
+En el panel Workouts, tenemos las opciones de editar o añadir un nuevo workout.
 
-**Editar**
+![Captura de pantalla 2025-04-01 183222](https://github.com/user-attachments/assets/deed8ed4-c661-45ba-99f3-8814cb35f0a9)
+> Panel de Workouts.
 
-_Para editar un Workout existente, primero debe seleccionar el Workout a modificar y seguidamente pulsar el botón 'Edit'._
+### **1. Editar Workout**
+
+> [!NOTE]
+> _Para editar un Workout existente, primero debe seleccionar el Workout a modificar y seguidamente pulsar el botón 'Edit'._
 
 ![Captura de pantalla 2025-04-01 184147](https://github.com/user-attachments/assets/4dc5952f-18af-405c-b239-1403e72ef4ea)
 
-Para editar un Workout existente tenemos las siguientes opciones:
+Para editar un Workout existente debemos hacer lo siguiente:
 
-- Cambiar el nombre -> Escribir el nuevo nombre en el campo de texto.
-- Cambiar la fecha -> En el desplegable aparecerá un calendario para poder seleccionar la nueva fecha.
-- Asignar ejercicios -> Seleccionar un ejercicio de la lista y pulsar el botón 'Add'.
-- Eliminar ejercicios -> Seleccionar un ejercicio de la lista y pulsar el botón 'Remove'.
+1. Campo _**Name**_ -> Permite cambiar el nombre.
+2. Desplegable _**For Date**_ -> Permite cambiar la fecha.
+3. Lista _**Exercises List**_ -> Permite seleccionar un ejercicio de la lista.  
+   - Una vez seleccionado el ejercicio, pulsar el botón _Add_ para añadirlo al workout.
+   - Una vez seleccionado el ejercicio, pulsar el botón _Remove_ para eliminarlo del workout.
 
-Botón Save Workout : Para guardar los nuevos cambios realizados.
-Botón Remove : Para eliminar los cambios realizados que no queremos guardar.
-Botón Delete Workout : Para eliminar un Workout.
-Botón Exit : Para salir de la ventana sin realizar ningún cambio.
+Una vez tenemos los cambios realizados tenemos las siguientes opciones: 
 
-**Añadir**
-_Para añadir un nuevo Workout simplemente pulse el botón 'Add'._
+- Botón _**Save Workout**_ : Guarda los cambios realizados.
+- Botón _**Remove**_ : Elimina los cambios realizados que no queremos guardar.
+- Botón _**Delete Workout**_ : Elimina el Workout.
+- Botón _**Exit**_ : Cerrar la ventana sin realizar ningún cambio.
+
+### **2. Añadir un nuevo Workout**
+
+> [!NOTE]
+> _Primero debe seleccionar un usuario y seguidamente pulse el botón 'Add' para crear uno nuevo o asignar uno existente._
 
 ![Captura de pantalla 2025-04-01 185413](https://github.com/user-attachments/assets/7ee1818d-ad4b-4fb3-a961-8e21ffbd6bc1)
 
-Para añadir un nuevo Workout tenemos las siguientes opciones:
+Para añadir un nuevo Workout debemos hacer lo siguiente:
 
-- Asignar un nombre -> Escribir el nombre en el campo de texto.
-- Asignar una fecha -> En el desplegable aparecerá un calendario para poder seleccionar la fecha.
-- Asignar ejercicios -> Seleccionar un ejercicio de la lista y pulsar el botón 'Add'.
-- Eliminar ejercicios -> Seleccionar un ejercicio de la lista y pulsar el botón 'Remove'.
-- Asignar un un Workout -> Pulsar el botón 'Add existing workout' (mostrará una ventana emergente con un menú desplegable con todos los workouts existentes) pulsar 'Add' para añadir el workout o 'Cancel' para cancelar la operación.
+1. Campo _**Name**_ -> Permite asignar el nombre.
+2. Desplegable _**For Date**_ -> Permite asignar una fecha.
+3. Lista _**Exercises List**_ -> Permite seleccionar un ejercicio de la lista.  
+   - Una vez seleccionado el ejercicio, pulsar el botón _Add_ para añadirlo al workout.
+   - Una vez seleccionado el ejercicio, pulsar el botón _Remove_ para eliminarlo del workout.
+4. Botón _**Workout**_ -> Al pulsar el botón mostrará una ventana emergente con un una lista desplegable con todos los workouts existentes.
+   - Una vez seleccionado el workout, pulsar el botón _Add_ para asignarlo al usuario previamente seleccionado.
+   - Si no deseas asignar ningún workout, pulsar _**Cancel**_
 
-Botón Add existing workout : Para asignar un workout al usuario seleccionado.
-Botón Save Workout : Para guardar el nuevo workout.
-Botón Remove : Para eliminar los datos introducidos.
-Botón Exit : Para salir de la ventana sin realizar ningún cambio.
+Una vez tenemos los cambios realizados tenemos las siguientes opciones: 
 
+- Botón _**Add existing workout**_ : Asigna un workout al usuario seleccionado.
+- Botón _**Save Workout**_ : Guarda los cambios realizados.
+- Botón _**Remove**_ : Elimina los cambios realizados que no queremos guardar.
+- Botón _**Exit**_ : Cerrar la ventana sin realizar ningún cambio.
 
+## Exercise.
 
+En el panel Exercise Details, tenemos las opciones de editar o eliminar un ejercicio.
+
+![Captura de pantalla 2025-04-01 212919](https://github.com/user-attachments/assets/21f1b410-3cea-431e-bc45-6c74d3e8b370)
+> Panel de Exercises.
 
 
 

@@ -18,14 +18,12 @@ Welcome to the DI04---Rensisfit wiki!
 
 ### Iniciar aplicación
 
-## Primeros Pasos: 
+#### Primeros Pasos: 
 
 1. Pulsar el botón Login.
 2. Introducir email y contraseña.
 3. Pulsar 'Login' para acceder a la aplicación o pulsar 'Cancelar'.
 
-
-
-
+![2025_04_01_15_06_17_mkv_V3](https://github.com/user-attachments/assets/be6dddea-8d18-4837-90a8-ca6660464afa)
 > Se muestra una pantalla de inicio con el título RensisFit, un elnace Web y un botón para iniciar sesión.
 

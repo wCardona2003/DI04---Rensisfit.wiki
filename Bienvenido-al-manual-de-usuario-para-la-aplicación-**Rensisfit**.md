@@ -1,6 +1,4 @@
-# Bienvenido al manual de usuario para la aplicación **Rensisfit**
-
-## Instalación
+# Instalación
 
 ### Requisitos
 - Java 17 o superior.

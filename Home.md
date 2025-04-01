@@ -11,5 +11,8 @@ Bienvenido al manual de usuario para la aplicación **Rensisfit**.
 ###Descargar el proyecto
 - Acceder al siguiente enlace: https://github.com/wCardona2003/DI04---Rensisfit.git.
 - En la pestaña 'código' pulsar 'Descargar Zip'.
+- Una vez descargado, extraer el proyecto y abrirlo con un IDE.
+
+###
 
 

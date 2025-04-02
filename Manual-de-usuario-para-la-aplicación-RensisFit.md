@@ -59,7 +59,7 @@ Para editar un Workout existente debemos hacer lo siguiente:
 Con todos los cambios realizados tenemos las siguientes opciones: 
 
 - Botón **Save Workout** : Guarda los cambios realizados.
-- Botón **Remove** : Elimina los cambios realizados que no queremos guardar.
+- Botón **Remove** : Elimina los cambios realizados que no queremos guardar (pendiente de implementar).
 - Botón **Delete Workout** : Elimina el Workout.
 - Botón **Exit** : Cerrar la ventana sin realizar ningún cambio.
 
@@ -85,7 +85,7 @@ Con todos los campos completos tenemos las siguientes opciones:
 
 - Botón **Add existing workout** : Asigna un workout al usuario seleccionado.
 - Botón **Save Workout** : Guarda los cambios realizados.
-- Botón **Remove** : Elimina los cambios realizados que no queremos guardar.
+- Botón **Remove** : Elimina los cambios realizados que no queremos guardar(pendiente de implementar).
 - Botón **Exit** : Cerrar la ventana sin realizar ningún cambio.
 
 ## Exercise
@@ -94,6 +94,10 @@ En el panel Exercise Details, tenemos las opciones de editar o eliminar un ejerc
 
 ![Captura de pantalla 2025-04-01 212919](https://github.com/user-attachments/assets/21f1b410-3cea-431e-bc45-6c74d3e8b370)
 > Panel de Exercises.
+
+En el panel tenemos dos opciones: 
+- Botón **Edit** : Permite editar la información del ejercicio (pendiente de implementar).
+- Botón **Remove** : Elimina un ejercicio (pendiente de implementar).
 
 
 
